@@ -1,0 +1,251 @@
+body {
+    font-family: Georgia, serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header section with navigation */
+.header {
+    background-color: #0266ca;
+    color: white;
+    padding: 20px 0;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0 0 15px 0;
+    padding: 0;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Navigation styling */
+.nav {
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-item {
+    background-color: #3498db;
+    padding: 12px 20px;
+    border-radius: 5px;
+    border: 2px solid #2980b9;
+    transition: all 0.3s ease;
+}
+
+.nav-item:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+.nav-item a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Container for main content */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Card-based layout sections */
+.content-section {
+    background-color: white;
+    margin: 25px 0;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading styles demonstrating text properties */
+h2 {
+    color: #2c3e50;
+    font-size: 2rem;
+    margin: 0 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #3498db;
+}
+
+h3 {
+    color: #e74c3c;
+    font-size: 1.4rem;
+    margin: 25px 0 15px 0;
+    padding: 10px 0;
+}
+
+/* Paragraph styling */
+p {
+    margin: 15px 0;
+    padding: 0;
+    font-size: 1.1rem;
+    text-align: justify;
+}
+
+/* Box Model demonstration boxes */
+.box-demo {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+
+.demo-box {
+    width: 200px;
+    height: 150px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: white;
+}
+
+/* Different box model examples */
+.margin-demo {
+    background-color: #e74c3c;
+    margin: 20px;
+    border: 5px solid #c0392b;
+    padding: 15px;
+}
+
+.padding-demo {
+    background-color: #f39c12;
+    margin: 10px;
+    border: 3px solid #e67e22;
+    padding: 25px;
+}
+
+.border-demo {
+    background-color: #27ae60;
+    margin: 15px;
+    border: 8px dashed #229954;
+    padding: 10px;
+}
+
+.combined-demo {
+    background-color: #9b59b6;
+    margin: 25px;
+    border: 6px solid #8e44ad;
+    padding: 20px;
+}
+
+/* Button styling */
+.button-section {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.demo-button {
+    background-color: #3498db;
+    color: white;
+    padding: 15px 30px;
+    margin: 10px;
+    border: 3px solid #2980b9;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.demo-button:hover {
+    background-color: #2980b9;
+    border-color: #1f4e79;
+    transform: scale(1.05);
+}
+
+.demo-button.secondary {
+    background-color: #95a5a6;
+    border-color: #7f8c8d;
+}
+
+.demo-button.secondary:hover {
+    background-color: #7f8c8d;
+    border-color: #566569;
+}
+
+/* List styling */
+.styled-list {
+    background-color: #ecf0f1;
+    padding: 25px;
+    margin: 20px 0;
+    border-left: 5px solid #3498db;
+    border-radius: 0 8px 8px 0;
+}
+
+.styled-list ul {
+    margin: 10px 0;
+    padding-left: 30px;
+}
+
+.styled-list li {
+    margin: 8px 0;
+    padding: 5px 0;
+    font-size: 1.1rem;
+}
+
+/* Highlight box */
+.highlight-box {
+    background-color: #fff3cd;
+    border: 2px solid #ffc107;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 25px 0;
+    border-left: 6px solid #ff9800;
+}
+
+.highlight-box h4 {
+    color: #850404;
+    margin: 0 0 10px 0;
+    font-size: 1.3rem;
+}
+
+/* Footer */
+.footer {
+    background-color: #0266ca;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .box-demo {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .demo-box {
+        margin: 10px 0;
+    }
+}

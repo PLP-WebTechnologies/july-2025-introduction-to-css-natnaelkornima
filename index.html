@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Basics & Box Model Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>CSS Basics & Box Model Assignment</h1>
+        <nav class="nav">
+            <ul>
+                <li class="nav-item"><a href="#introduction">Introduction</a></li>
+                <li class="nav-item"><a href="#box-model">Box Model</a></li>
+                <li class="nav-item"><a href="#styling">Styling</a></li>
+                <li class="nav-item"><a href="#conclusion">Conclusion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="introduction" class="content-section">
+            <h2>Welcome to CSS Fundamentals</h2>
+            <p>This page demonstrates the essential concepts of CSS styling and the Box Model. Each element on this page has been carefully styled to show how CSS properties affect the appearance and layout of web content.</p>
+            
+            <p>The CSS Box Model is fundamental to understanding how browsers calculate the size and spacing of elements. Every HTML element is essentially a rectangular box, and CSS gives us control over the dimensions, spacing, and visual properties of these boxes.</p>
+
+            <div class="highlight-box">
+                <h4>Key Learning Objectives</h4>
+                <p>Through this assignment, you'll master basic CSS properties, understand how the Box Model affects layout, and learn to create visually appealing web pages using external stylesheets.</p>
+            </div>
+        </section>
+
+        <section id="box-model" class="content-section">
+            <h2>Understanding the CSS Box Model</h2>
+            
+            <h3>What is the Box Model?</h3>
+            <p>The CSS Box Model describes how the different parts of an element's box work together: content, padding, border, and margin. Each of these properties affects the total space an element occupies on the page.</p>
+
+            <div class="styled-list">
+                <h4>Box Model Components:</h4>
+                <ul>
+                    <li><strong>Content:</strong> The actual content of the element (text, images, etc.)</li>
+                    <li><strong>Padding:</strong> Space between the content and the border</li>
+                    <li><strong>Border:</strong> The line around the padding and content</li>
+                    <li><strong>Margin:</strong> Space outside the border, separating the element from others</li>
+                </ul>
+            </div>
+
+            <h3>Box Model Demonstration</h3>
+            <p>The boxes below show different combinations of margin, padding, and border properties. Notice how each affects the total space and visual appearance:</p>
+
+            <div class="box-demo">
+                <div class="demo-box margin-demo">
+                    Large Margin<br>
+                    Medium Padding<br>
+                    Thick Border
+                </div>
+                <div class="demo-box padding-demo">
+                    Small Margin<br>
+                    Large Padding<br>
+                    Thin Border
+                </div>
+                <div class="demo-box border-demo">
+                    Medium Margin<br>
+                    Small Padding<br>
+                    Dashed Border
+                </div>
+                <div class="demo-box combined-demo">
+                    Large Margin<br>
+                    Large Padding<br>
+                    Solid Border
+                </div>
+            </div>
+        </section>
+
+        <section id="styling" class="content-section">
+            <h2>CSS Styling Properties</h2>
+            
+            <h3>Typography and Colors</h3>
+            <p>This page demonstrates various CSS properties for controlling text appearance, including font-size, font-weight, color, and line-height. Notice how different headings use different colors and sizes to create visual hierarchy.</p>
+
+            <h3>Background and Layout</h3>
+            <p>Background colors are used throughout this page to visually separate content sections and demonstrate how the Box Model affects spacing. The container uses a maximum width and auto margins to center content on the page.</p>
+
+            <div class="button-section">
+                <button class="demo-button">Primary Button</button>
+                <button class="demo-button secondary">Secondary Button</button>
+            </div>
+
+            <div class="highlight-box">
+                <h4>CSS Best Practices Demonstrated</h4>
+                <p>This assignment showcases organized CSS with clear selectors, consistent spacing, proper use of the Box Model, and responsive design principles. The stylesheet is structured with comments and logical grouping of related styles.</p>
+            </div>
+        </section>
+
+        <section id="conclusion" class="content-section">
+            <h2>Assignment Summary</h2>
+            
+            <p>This page successfully demonstrates the core objectives of the CSS Basics and Box Model assignment:</p>
+
+            <div class="styled-list">
+                <ul>
+                    <li>External CSS stylesheet properly linked to HTML</li>
+                    <li>Comprehensive use of basic CSS properties (color, font-size, margin, padding, border, background)</li>
+                    <li>Clear demonstration of Box Model concepts through visual examples</li>
+                    <li>Well-organized, commented CSS code with proper selectors</li>
+                    <li>Consistent layout and spacing throughout the page</li>
+                    <li>Responsive design considerations for different screen sizes</li>
+                </ul>
+            </div>
+
+            <p>The combination of structured HTML and thoughtful CSS creates a cohesive, visually appealing webpage that serves as both a learning tool and a practical demonstration of fundamental web styling concepts.</p>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 CSS Basics & Box Model Assignment | Demonstrating Fundamental Web Styling Concepts</p>
+    </footer>
+</body>
+</html>
